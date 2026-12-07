@@ -1,0 +1,10 @@
+name: "Elmo"
+description: "Open-source tool that tracks how a brand appears in AI search answers and can be self-hosted."
+source_url: "https://github.com/elmohq/elmo"
+category: "AI Search Visibility"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/elmohq/elmo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

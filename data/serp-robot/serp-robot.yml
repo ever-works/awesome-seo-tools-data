@@ -1,0 +1,10 @@
+name: "SERP Robot"
+description: "Rank monitoring tool with scheduled checks, search engine coverage and email reports."
+source_url: "https://www.serprobot.com/"
+category: "Rank Tracking"
+tags:
+  - "paid"
+  - "small-business"
+icon_url: "https://icons.duckduckgo.com/ip3/www.serprobot.com.ico"
+markdown: "## Links\n\n- Website: <https://www.serprobot.com/>\n"
+updated_at: "2026-12-07 17:28"

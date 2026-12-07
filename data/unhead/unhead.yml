@@ -1,0 +1,10 @@
+name: "Unhead"
+description: "Framework-independent head manager used by Vue and Nuxt to handle titles, meta tags and scripts."
+source_url: "https://unhead.unjs.io/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/unhead.unjs.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://unhead.unjs.io/>\n- Repository: <https://github.com/unjs/unhead>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

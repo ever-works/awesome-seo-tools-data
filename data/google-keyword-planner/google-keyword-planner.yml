@@ -1,0 +1,10 @@
+name: "Google Keyword Planner"
+description: "Free tool inside Google Ads that returns keyword ideas, search volume ranges and bid estimates."
+source_url: "https://ads.google.com/home/tools/keyword-planner/"
+category: "Keyword Research"
+tags:
+  - "free-plan"
+  - "google"
+icon_url: "https://icons.duckduckgo.com/ip3/ads.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://ads.google.com/home/tools/keyword-planner/>\n"
+updated_at: "2026-12-07 17:28"

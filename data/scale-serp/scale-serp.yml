@@ -1,0 +1,10 @@
+name: "Scale SERP"
+description: "Google results scraping API that returns structured SERP data for rank tracking and research."
+source_url: "https://trajectdata.com/serp/scale-serp-api/"
+category: "Rank Tracking"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/trajectdata.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://trajectdata.com/serp/scale-serp-api/>\n"
+updated_at: "2026-12-07 17:28"

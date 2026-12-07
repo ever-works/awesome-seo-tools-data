@@ -1,0 +1,11 @@
+name: "Semrush"
+description: "Large online suite covering keyword research, competitor analysis, site audits, rank tracking, backlinks and content tools, with paid tiers and a limited free account."
+source_url: "https://www.semrush.com/"
+category: "All-in-One SEO Suites"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.semrush.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.semrush.com/>\n"
+updated_at: "2026-12-07 17:28"

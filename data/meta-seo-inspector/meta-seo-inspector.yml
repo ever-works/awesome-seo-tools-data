@@ -1,0 +1,10 @@
+name: "META SEO inspector"
+description: "Chrome extension that lists a page's meta tags, headings, structured data and other SEO elements in a panel."
+source_url: "https://chromewebstore.google.com/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef"
+category: "SEO Plugins & Extensions"
+tags:
+  - "free-plan"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/chromewebstore.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://chromewebstore.google.com/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef>\n"
+updated_at: "2026-12-07 17:28"

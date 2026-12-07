@@ -1,0 +1,9 @@
+name: "Bing Places for Business"
+description: "Microsoft's free service for adding and managing a business listing on Bing Maps and search."
+source_url: "https://www.bing.com/forbusiness/"
+category: "Local SEO"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bing.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.bing.com/forbusiness/>\n"
+updated_at: "2026-12-07 17:28"

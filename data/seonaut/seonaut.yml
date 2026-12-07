@@ -1,0 +1,10 @@
+name: "SEOnaut"
+description: "Open-source SEO auditing tool that crawls a site and reports issues such as broken links, duplicate titles and missing tags."
+source_url: "https://seonaut.org/"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "crawler"
+icon_url: "https://icons.duckduckgo.com/ip3/seonaut.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://seonaut.org/>\n- Repository: <https://github.com/StJudeWasHere/seonaut>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

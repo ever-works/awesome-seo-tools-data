@@ -1,0 +1,10 @@
+name: "Rank Math Rank Tracker"
+description: "Keyword tracking feature inside the Rank Math plugin that reports positions from Google Search Console data."
+source_url: "https://rankmath.com/kb/rank-tracker/"
+category: "Rank Tracking"
+tags:
+  - "freemium"
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/rankmath.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://rankmath.com/kb/rank-tracker/>\n"
+updated_at: "2026-12-07 17:28"

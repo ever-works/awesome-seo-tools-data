@@ -1,0 +1,10 @@
+name: "GSC Wizard"
+description: "Tool that analyzes Search Console data to find ranking opportunities and declines."
+source_url: "https://www.gscwizard.com/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "paid"
+  - "search-console"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gscwizard.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.gscwizard.com/>\n"
+updated_at: "2026-12-07 17:28"

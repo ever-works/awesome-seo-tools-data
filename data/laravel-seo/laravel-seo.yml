@@ -1,0 +1,10 @@
+name: "laravel-seo"
+description: "Laravel package that stores SEO data for models and renders meta tags, Open Graph data and structured data."
+source_url: "https://github.com/ralphjsmit/laravel-seo"
+category: "SEO Plugins & Extensions"
+tags:
+  - "open-source"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/ralphjsmit/laravel-seo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

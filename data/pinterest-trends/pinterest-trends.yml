@@ -1,0 +1,10 @@
+name: "Pinterest Trends"
+description: "Free Pinterest tool that shows how searches for topics change over time on the platform."
+source_url: "https://trends.pinterest.com/"
+category: "Keyword Research"
+tags:
+  - "free-plan"
+  - "trends"
+icon_url: "https://icons.duckduckgo.com/ip3/trends.pinterest.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://trends.pinterest.com/>\n"
+updated_at: "2026-12-07 17:28"

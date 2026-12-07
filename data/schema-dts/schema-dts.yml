@@ -1,0 +1,10 @@
+name: "schema-dts"
+description: "TypeScript definitions for Schema.org vocabulary to write type-checked JSON-LD."
+source_url: "https://github.com/google/schema-dts"
+category: "SEO Plugins & Extensions"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/google/schema-dts>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

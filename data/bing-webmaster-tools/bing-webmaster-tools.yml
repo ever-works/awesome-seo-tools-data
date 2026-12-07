@@ -1,0 +1,9 @@
+name: "Bing Webmaster Tools"
+description: "Microsoft's free service for submitting sites, checking indexing and viewing search traffic data for Bing."
+source_url: "https://www.bing.com/webmasters/about"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bing.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.bing.com/webmasters/about>\n"
+updated_at: "2026-12-07 17:28"

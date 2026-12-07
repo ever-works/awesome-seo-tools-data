@@ -1,0 +1,10 @@
+name: "Web Developer Extension"
+description: "Browser extension that adds a toolbar of web page inspection tools, useful for checking page structure and meta data."
+source_url: "https://chrispederick.com/work/web-developer/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "free-plan"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/chrispederick.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://chrispederick.com/work/web-developer/>\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,82 @@
+- id: agency
+  name: "Agency"
+- id: ai-powered
+  name: "AI-Powered"
+- id: algorithm-updates
+  name: "Algorithm Updates"
+- id: analytics
+  name: "Analytics"
+- id: api
+  name: "API"
+- id: chrome-extension
+  name: "Chrome Extension"
+- id: cli
+  name: "CLI"
+- id: clustering
+  name: "Clustering"
+- id: crawler
+  name: "Crawler"
+- id: dashboards
+  name: "Dashboards"
+- id: desktop
+  name: "Desktop"
+- id: digital-pr
+  name: "Digital PR"
+- id: e-commerce
+  name: "E-commerce"
+- id: enterprise
+  name: "Enterprise"
+- id: free-plan
+  name: "Free Plan"
+- id: freemium
+  name: "Freemium"
+- id: google
+  name: "Google"
+- id: indexing
+  name: "Indexing"
+- id: internal-linking
+  name: "Internal Linking"
+- id: javascript
+  name: "JavaScript"
+- id: listings
+  name: "Listings"
+- id: log-analysis
+  name: "Log Analysis"
+- id: monitoring
+  name: "Monitoring"
+- id: open-source
+  name: "Open Source"
+- id: outreach
+  name: "Outreach"
+- id: page-speed
+  name: "Page Speed"
+- id: paid
+  name: "Paid"
+- id: php
+  name: "PHP"
+- id: privacy
+  name: "Privacy"
+- id: python
+  name: "Python"
+- id: questions
+  name: "Questions"
+- id: reviews
+  name: "Reviews"
+- id: ruby
+  name: "Ruby"
+- id: schema
+  name: "Schema"
+- id: search-console
+  name: "Search Console"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: shopify
+  name: "Shopify"
+- id: site-audit
+  name: "Site Audit"
+- id: small-business
+  name: "Small Business"
+- id: trends
+  name: "Trends"
+- id: wordpress
+  name: "WordPress"

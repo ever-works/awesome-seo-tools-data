@@ -1,0 +1,10 @@
+name: "svelte-meta-tags"
+description: "Svelte component for managing SEO meta tags, Open Graph and JSON-LD."
+source_url: "https://github.com/oekazuma/svelte-meta-tags"
+category: "SEO Plugins & Extensions"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/oekazuma/svelte-meta-tags>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

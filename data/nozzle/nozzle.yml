@@ -1,0 +1,10 @@
+name: "Nozzle"
+description: "Rank tracking platform that stores the full top results for each query and lets teams analyze SERP data in depth."
+source_url: "https://nozzle.io/"
+category: "Rank Tracking"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/nozzle.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://nozzle.io/>\n"
+updated_at: "2026-12-07 17:28"

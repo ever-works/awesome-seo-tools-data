@@ -1,0 +1,10 @@
+name: "Plausible"
+description: "Privacy-friendly web analytics with a simple dashboard and Search Console integration. Available hosted or self-hosted."
+source_url: "https://plausible.io/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "open-source"
+  - "privacy"
+icon_url: "https://icons.duckduckgo.com/ip3/plausible.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://plausible.io/>\n- Repository: <https://github.com/plausible/analytics>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

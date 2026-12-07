@@ -1,0 +1,10 @@
+name: "SerpBear"
+description: "Self-hosted tool that tracks keyword positions in Google, sends email alerts and connects to Google Search Console. The code is available on GitHub."
+source_url: "https://github.com/towfiqi/serpbear"
+category: "Rank Tracking"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/towfiqi/serpbear>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

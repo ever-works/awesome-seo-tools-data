@@ -1,0 +1,10 @@
+name: "Calibre"
+description: "Site speed monitoring service that runs scheduled tests and shows performance budgets and Core Web Vitals."
+source_url: "https://calibreapp.com/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "paid"
+  - "page-speed"
+icon_url: "https://icons.duckduckgo.com/ip3/calibreapp.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://calibreapp.com/>\n"
+updated_at: "2026-12-07 17:28"

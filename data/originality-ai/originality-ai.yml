@@ -1,0 +1,10 @@
+name: "Originality.ai"
+description: "Checks text for AI generation and plagiarism, with a readability score and fact-check tools."
+source_url: "https://originality.ai/"
+category: "Content Optimization"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/originality.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://originality.ai/>\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "SerpHouse"
+description: "Real-time SERP API that supports Google, Bing and Yahoo with location targeting."
+source_url: "https://serphouse.com/"
+category: "Rank Tracking"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/serphouse.com.ico"
+markdown: "## Links\n\n- Website: <https://serphouse.com/>\n"
+updated_at: "2026-12-07 17:28"

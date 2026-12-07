@@ -1,0 +1,10 @@
+name: "python-seo-analyzer"
+description: "Python module that crawls a site and analyzes titles, descriptions, headings and word counts."
+source_url: "https://github.com/sethblack/python-seo-analyzer"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/sethblack/python-seo-analyzer>\n\nLicense: BSD-2-Clause.\n"
+updated_at: "2026-12-07 17:28"

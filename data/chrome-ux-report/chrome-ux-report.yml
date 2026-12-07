@@ -1,0 +1,10 @@
+name: "Chrome UX Report"
+description: "Google's public dataset of real-user Core Web Vitals measurements, available through an API and BigQuery."
+source_url: "https://developer.chrome.com/docs/crux"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "google"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.chrome.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://developer.chrome.com/docs/crux>\n"
+updated_at: "2026-12-07 17:28"

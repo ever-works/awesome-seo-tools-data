@@ -1,0 +1,10 @@
+name: "Umami"
+description: "Open-source, privacy-focused web analytics with a lightweight tracker and simple reports."
+source_url: "https://umami.is/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "open-source"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/umami.is.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://umami.is/>\n- Repository: <https://github.com/umami-software/umami>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

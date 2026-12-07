@@ -1,0 +1,10 @@
+name: "Checkbot"
+description: "Browser extension that crawls a site and checks SEO, speed and security best practices."
+source_url: "https://www.checkbot.io/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "freemium"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/www.checkbot.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.checkbot.io/>\n"
+updated_at: "2026-12-07 17:28"

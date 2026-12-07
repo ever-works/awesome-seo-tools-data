@@ -1,0 +1,9 @@
+name: "SearchVolume.io"
+description: "Search volume lookup that returns Google keyword data for sets of terms across many countries."
+source_url: "https://searchvolume.io/"
+category: "Keyword Research"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/searchvolume.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://searchvolume.io/>\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,9 @@
+name: "Pa11y"
+description: "Automated accessibility testing tools for the command line and CI, useful alongside technical SEO checks."
+source_url: "https://pa11y.org/"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/pa11y.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pa11y.org/>\n- Repository: <https://github.com/pa11y/pa11y>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

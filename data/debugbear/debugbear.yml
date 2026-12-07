@@ -1,0 +1,10 @@
+name: "DebugBear"
+description: "Monitors Core Web Vitals and page speed over time with lab tests and real user data and sends alerts on regressions."
+source_url: "https://www.debugbear.com/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "paid"
+  - "page-speed"
+icon_url: "https://icons.duckduckgo.com/ip3/www.debugbear.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.debugbear.com/>\n"
+updated_at: "2026-12-07 17:28"

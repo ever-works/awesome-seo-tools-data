@@ -1,0 +1,11 @@
+name: "Search Console API"
+description: "Google's API for reading Search Console data such as queries, pages and indexing status into custom reports."
+source_url: "https://developers.google.com/webmaster-tools"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "free-plan"
+  - "api"
+  - "google"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://developers.google.com/webmaster-tools>\n"
+updated_at: "2026-12-07 17:28"

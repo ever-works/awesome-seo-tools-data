@@ -1,0 +1,9 @@
+name: "Thruuu"
+description: "Analyzes the top search results for a keyword and extracts headings, entities and word counts to guide content briefs."
+source_url: "https://thruuu.com/"
+category: "Keyword Research"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/thruuu.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://thruuu.com/>\n"
+updated_at: "2026-12-07 17:28"

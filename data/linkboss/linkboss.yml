@@ -1,0 +1,10 @@
+name: "LinkBoss"
+description: "Internal linking tool that analyzes a site's content and suggests or inserts links automatically."
+source_url: "https://linkboss.io/"
+category: "Content Optimization"
+tags:
+  - "paid"
+  - "internal-linking"
+icon_url: "https://icons.duckduckgo.com/ip3/linkboss.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://linkboss.io/>\n"
+updated_at: "2026-12-07 17:28"

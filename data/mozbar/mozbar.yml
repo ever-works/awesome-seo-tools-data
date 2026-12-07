@@ -1,0 +1,10 @@
+name: "MozBar"
+description: "Moz's Chrome extension that displays page and domain authority, link metrics and on-page elements as you browse."
+source_url: "https://moz.com/products/pro/seo-toolbar"
+category: "SEO Plugins & Extensions"
+tags:
+  - "freemium"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/moz.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://moz.com/products/pro/seo-toolbar>\n"
+updated_at: "2026-12-07 17:28"

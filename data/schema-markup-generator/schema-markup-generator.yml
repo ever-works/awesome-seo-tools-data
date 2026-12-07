@@ -1,0 +1,10 @@
+name: "Schema Markup Generator"
+description: "Free generator for JSON-LD structured data from the technicalseo.com tool set."
+source_url: "https://technicalseo.com/tools/schema-markup-generator/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "schema"
+icon_url: "https://icons.duckduckgo.com/ip3/technicalseo.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://technicalseo.com/tools/schema-markup-generator/>\n"
+updated_at: "2026-12-07 17:28"

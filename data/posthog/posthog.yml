@@ -1,0 +1,10 @@
+name: "PostHog"
+description: "Product analytics platform with web analytics, session replay and feature flags. Available in the cloud or self-hosted."
+source_url: "https://posthog.com/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "open-source"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/posthog.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://posthog.com/>\n- Repository: <https://github.com/PostHog/posthog>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

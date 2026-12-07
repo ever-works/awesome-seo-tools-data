@@ -1,0 +1,9 @@
+name: "BuzzSumo"
+description: "Content research tool that shows which topics and articles get shared and linked, and monitors brand mentions."
+source_url: "https://buzzsumo.com/"
+category: "Keyword Research"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/buzzsumo.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://buzzsumo.com/>\n"
+updated_at: "2026-12-07 17:28"

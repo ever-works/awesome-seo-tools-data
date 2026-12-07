@@ -1,0 +1,22 @@
+- id: all-in-one-seo-suites
+  name: "All-in-One SEO Suites"
+- id: rank-tracking
+  name: "Rank Tracking"
+- id: keyword-research
+  name: "Keyword Research"
+- id: technical-seo-and-site-audits
+  name: "Technical SEO & Site Audits"
+- id: backlinks-and-link-building
+  name: "Backlinks & Link Building"
+- id: content-optimization
+  name: "Content Optimization"
+- id: local-seo
+  name: "Local SEO"
+- id: seo-plugins-and-extensions
+  name: "SEO Plugins & Extensions"
+- id: seo-reporting-and-dashboards
+  name: "SEO Reporting & Dashboards"
+- id: open-source-seo-tools
+  name: "Open-Source SEO Tools"
+- id: ai-search-visibility
+  name: "AI Search Visibility"

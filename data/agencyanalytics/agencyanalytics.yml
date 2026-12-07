@@ -1,0 +1,10 @@
+name: "AgencyAnalytics"
+description: "Reporting platform for marketing agencies that pulls data from many sources into white-label dashboards and reports."
+source_url: "https://agencyanalytics.com/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "paid"
+  - "agency"
+icon_url: "https://icons.duckduckgo.com/ip3/agencyanalytics.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://agencyanalytics.com/>\n"
+updated_at: "2026-12-07 17:28"

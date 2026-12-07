@@ -1,0 +1,10 @@
+name: "Rank Prompt"
+description: "Tool that checks how a brand ranks in ChatGPT, Gemini and other AI answers for chosen prompts."
+source_url: "https://rankprompt.com/"
+category: "AI Search Visibility"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/rankprompt.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://rankprompt.com/>\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,9 @@
+name: "Ahrefs Backlink Checker"
+description: "Free page from Ahrefs that shows the top backlinks and key link metrics for a domain or URL."
+source_url: "https://ahrefs.com/backlink-checker"
+category: "Backlinks & Link Building"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/ahrefs.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://ahrefs.com/backlink-checker>\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,9 @@
+name: "SEOmatic"
+description: "Craft CMS plugin that manages meta tags, sitemaps, structured data and social tags from one place."
+source_url: "https://plugins.craftcms.com/seomatic"
+category: "SEO Plugins & Extensions"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/plugins.craftcms.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://plugins.craftcms.com/seomatic>\n"
+updated_at: "2026-12-07 17:28"

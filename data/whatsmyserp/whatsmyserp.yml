@@ -1,0 +1,9 @@
+name: "Whatsmyserp"
+description: "Rank tracker for Google that refreshes positions every day or on demand."
+source_url: "https://whatsmyserp.com/"
+category: "Rank Tracking"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/whatsmyserp.com.ico"
+markdown: "## Links\n\n- Website: <https://whatsmyserp.com/>\n"
+updated_at: "2026-12-07 17:28"

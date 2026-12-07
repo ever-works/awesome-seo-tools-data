@@ -1,0 +1,10 @@
+name: "Broken Link Checker for WordPress"
+description: "WordPress plugin that scans posts and pages for broken links and images and lists them for repair."
+source_url: "https://wordpress.org/plugins/broken-link-checker/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "free-plan"
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/wordpress.org.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://wordpress.org/plugins/broken-link-checker/>\n"
+updated_at: "2026-12-07 17:28"

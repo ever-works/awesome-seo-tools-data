@@ -1,0 +1,10 @@
+name: "Integrity"
+description: "Mac link checker that crawls a site to find broken links and, in its paid version, reports SEO and spelling problems."
+source_url: "https://peacockmedia.software/mac/integrity/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "desktop"
+icon_url: "https://icons.duckduckgo.com/ip3/peacockmedia.software.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://peacockmedia.software/mac/integrity/>\n"
+updated_at: "2026-12-07 17:28"

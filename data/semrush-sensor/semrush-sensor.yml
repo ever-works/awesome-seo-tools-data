@@ -1,0 +1,10 @@
+name: "Semrush Sensor"
+description: "Free tracker of search result volatility by category, used to spot Google ranking updates."
+source_url: "https://www.semrush.com/sensor/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "free-plan"
+  - "algorithm-updates"
+icon_url: "https://icons.duckduckgo.com/ip3/www.semrush.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.semrush.com/sensor/>\n"
+updated_at: "2026-12-07 17:28"

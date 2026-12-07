@@ -1,0 +1,10 @@
+name: "Nuxt SEO"
+description: "Collection of Nuxt modules for sitemaps, robots rules, meta tags, schema and social images."
+source_url: "https://nuxtseo.com/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "open-source"
+  - "javascript"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxtseo.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://nuxtseo.com/>\n- Repository: <https://github.com/harlan-zw/nuxt-seo>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

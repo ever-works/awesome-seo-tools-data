@@ -1,0 +1,10 @@
+name: "Surfer AI Tracker"
+description: "Surfer's tracker for measuring how often a site is mentioned in AI search answers."
+source_url: "https://surfer.ai/ai-tracker/"
+category: "AI Search Visibility"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/surfer.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://surfer.ai/ai-tracker/>\n"
+updated_at: "2026-12-07 17:28"

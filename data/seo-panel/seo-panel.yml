@@ -1,0 +1,10 @@
+name: "SEO Panel"
+description: "Self-hosted SEO control panel offering SERP tracking, site audits and backlink tools, plus an AI visibility suite that follows how a site appears in ChatGPT, Google AI Overviews and other AI engines."
+source_url: "https://www.seopanel.org/"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/www.seopanel.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.seopanel.org/>\n- Repository: <https://github.com/sendtogeo/Seo-Panel>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-12-07 17:28"

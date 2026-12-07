@@ -1,0 +1,10 @@
+name: "Lighthouse"
+description: "Open-source auditing tool from Google that tests web pages for performance, accessibility and SEO best practices."
+source_url: "https://developer.chrome.com/docs/lighthouse/"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "page-speed"
+icon_url: "https://icons.duckduckgo.com/ip3/developer.chrome.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://developer.chrome.com/docs/lighthouse/>\n- Repository: <https://github.com/GoogleChrome/lighthouse>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

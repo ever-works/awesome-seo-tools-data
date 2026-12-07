@@ -1,0 +1,9 @@
+name: "Semrush Local"
+description: "Semrush module for managing listings, tracking local rankings and monitoring reviews."
+source_url: "https://www.semrush.com/local/"
+category: "Local SEO"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.semrush.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.semrush.com/local/>\n"
+updated_at: "2026-12-07 17:28"

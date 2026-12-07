@@ -1,0 +1,10 @@
+name: "TinySEO"
+description: "Shopify app (formerly TinyIMG) that compresses images, adds alt text and applies basic SEO fixes for store pages."
+source_url: "https://tinyseo.com/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "freemium"
+  - "shopify"
+icon_url: "https://icons.duckduckgo.com/ip3/tinyseo.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://tinyseo.com/>\n"
+updated_at: "2026-12-07 17:28"

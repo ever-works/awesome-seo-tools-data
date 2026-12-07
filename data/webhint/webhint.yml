@@ -1,0 +1,9 @@
+name: "Webhint"
+description: "Open-source linting tool that checks sites for accessibility, performance and best-practice problems."
+source_url: "https://webhint.io/"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/webhint.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://webhint.io/>\n- Repository: <https://github.com/webhintio/hint>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

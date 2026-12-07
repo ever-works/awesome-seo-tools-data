@@ -1,0 +1,11 @@
+name: "Yoast SEO"
+description: "Widely used WordPress SEO plugin that handles meta tags, XML sitemaps, schema and content analysis, with a premium version."
+source_url: "https://yoast.com/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "freemium"
+  - "wordpress"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/yoast.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://yoast.com/>\n- Repository: <https://github.com/Yoast/wordpress-seo>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

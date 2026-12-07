@@ -1,0 +1,9 @@
+name: "llms-txt"
+description: "Reference project for the llms.txt proposal, with tools to generate files that guide language models around a site."
+source_url: "https://github.com/AnswerDotAI/llms-txt"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/AnswerDotAI/llms-txt>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:28"

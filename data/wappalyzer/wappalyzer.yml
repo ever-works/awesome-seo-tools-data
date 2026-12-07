@@ -1,0 +1,10 @@
+name: "Wappalyzer"
+description: "Technology lookup that identifies what websites are built with, offered as a browser extension and as data for sales and go-to-market teams building prospect lists and enriching CRM records."
+source_url: "https://www.wappalyzer.com/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "freemium"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wappalyzer.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.wappalyzer.com/>\n"
+updated_at: "2026-12-07 17:28"

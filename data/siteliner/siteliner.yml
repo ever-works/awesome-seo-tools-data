@@ -1,0 +1,9 @@
+name: "Siteliner"
+description: "Scans a site for duplicate content, broken links and internal link structure, with a free limit per month."
+source_url: "https://www.siteliner.com/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.siteliner.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.siteliner.com/>\n"
+updated_at: "2026-12-07 17:28"

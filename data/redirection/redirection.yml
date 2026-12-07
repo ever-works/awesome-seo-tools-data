@@ -1,0 +1,10 @@
+name: "Redirection"
+description: "WordPress plugin that manages 301 redirects and tracks 404 errors without needing server rules."
+source_url: "https://redirection.me/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "open-source"
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/redirection.me.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://redirection.me/>\n- Repository: <https://github.com/johngodley/redirection>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

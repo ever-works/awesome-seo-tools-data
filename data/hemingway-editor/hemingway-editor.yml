@@ -1,0 +1,9 @@
+name: "Hemingway Editor"
+description: "Editor that highlights hard-to-read sentences and passive voice to improve readability of web copy."
+source_url: "https://hemingwayapp.com/"
+category: "Content Optimization"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/hemingwayapp.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://hemingwayapp.com/>\n"
+updated_at: "2026-12-07 17:28"

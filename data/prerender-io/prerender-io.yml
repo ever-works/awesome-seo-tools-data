@@ -1,0 +1,9 @@
+name: "Prerender.io"
+description: "Prerendering service that serves rendered HTML of JavaScript sites to crawlers so pages can be indexed."
+source_url: "https://prerender.io/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/prerender.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://prerender.io/>\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "Screaming Frog Log File Analyser"
+description: "Desktop tool that imports server logs to show which URLs search engine bots crawl and how often."
+source_url: "https://www.screamingfrog.co.uk/log-file-analyser/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "freemium"
+  - "desktop"
+icon_url: "https://icons.duckduckgo.com/ip3/www.screamingfrog.co.uk.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.screamingfrog.co.uk/log-file-analyser/>\n"
+updated_at: "2026-12-07 17:28"

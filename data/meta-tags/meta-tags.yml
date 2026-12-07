@@ -1,0 +1,10 @@
+name: "meta-tags"
+description: "Ruby on Rails gem for setting page titles, descriptions and other meta tags from controllers and views."
+source_url: "https://github.com/kpumuk/meta-tags"
+category: "SEO Plugins & Extensions"
+tags:
+  - "open-source"
+  - "ruby"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/kpumuk/meta-tags>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "Prompt Monitor"
+description: "Monitors brand mentions and citations across AI chat engines for a set of tracked prompts."
+source_url: "https://www.promptmonitor.io/"
+category: "AI Search Visibility"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.promptmonitor.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.promptmonitor.io/>\n"
+updated_at: "2026-12-07 17:28"

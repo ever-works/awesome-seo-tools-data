@@ -1,0 +1,9 @@
+name: "KWFinder"
+description: "Keyword research tool from Mangools that shows search volume, difficulty and SERP details for a seed term in a simple interface."
+source_url: "https://mangools.com/kwfinder"
+category: "Keyword Research"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/mangools.com.ico"
+markdown: "## Links\n\n- Website: <https://mangools.com/kwfinder>\n"
+updated_at: "2026-12-07 17:28"

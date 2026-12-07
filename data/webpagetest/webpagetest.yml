@@ -1,0 +1,10 @@
+name: "WebPageTest"
+description: "Performance testing tool with detailed waterfall views, real browsers, device emulation and test locations around the world."
+source_url: "https://www.webpagetest.org/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "freemium"
+  - "page-speed"
+icon_url: "https://icons.duckduckgo.com/ip3/www.webpagetest.org.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.webpagetest.org/>\n"
+updated_at: "2026-12-07 17:28"

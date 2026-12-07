@@ -1,0 +1,9 @@
+name: "Topic"
+description: "Content brief builder that gathers questions, headings and keywords from search results."
+source_url: "https://www.usetopic.com/"
+category: "Content Optimization"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.usetopic.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.usetopic.com/>\n"
+updated_at: "2026-12-07 17:28"

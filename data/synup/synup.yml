@@ -1,0 +1,10 @@
+name: "Synup"
+description: "Local marketing software with an AI agent, Sydekick, that audits listings, replies to reviews and writes posts. It also follows what AI search says about a business."
+source_url: "https://synup.com/"
+category: "Local SEO"
+tags:
+  - "paid"
+  - "listings"
+icon_url: "https://icons.duckduckgo.com/ip3/synup.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://synup.com/>\n"
+updated_at: "2026-12-07 17:28"

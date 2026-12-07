@@ -1,0 +1,10 @@
+name: "Google Search Console"
+description: "Google's free service showing how a site appears in search, with indexing status, queries, links and Core Web Vitals reports."
+source_url: "https://search.google.com/search-console/about"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "google"
+icon_url: "https://icons.duckduckgo.com/ip3/search.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://search.google.com/search-console/about>\n"
+updated_at: "2026-12-07 17:28"

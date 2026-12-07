@@ -1,0 +1,10 @@
+name: "Exploding Topics"
+description: "Trend discovery database that lists topics and products with rising search interest before they peak."
+source_url: "https://explodingtopics.com/"
+category: "Keyword Research"
+tags:
+  - "freemium"
+  - "trends"
+icon_url: "https://icons.duckduckgo.com/ip3/explodingtopics.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://explodingtopics.com/>\n"
+updated_at: "2026-12-07 17:28"

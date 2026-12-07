@@ -1,0 +1,10 @@
+name: "Looker Studio"
+description: "Google's free dashboard and reporting tool that connects to Search Console, Analytics and many other data sources."
+source_url: "https://lookerstudio.google.com/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "free-plan"
+  - "google"
+icon_url: "https://icons.duckduckgo.com/ip3/lookerstudio.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://lookerstudio.google.com/>\n"
+updated_at: "2026-12-07 17:28"

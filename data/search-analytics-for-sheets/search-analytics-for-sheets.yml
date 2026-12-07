@@ -1,0 +1,10 @@
+name: "Search Analytics for Sheets"
+description: "Google Sheets add-on that pulls Search Console data into spreadsheets for reports and backups."
+source_url: "https://searchanalyticsforsheets.com/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "freemium"
+  - "search-console"
+icon_url: "https://icons.duckduckgo.com/ip3/searchanalyticsforsheets.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://searchanalyticsforsheets.com/>\n"
+updated_at: "2026-12-07 17:28"

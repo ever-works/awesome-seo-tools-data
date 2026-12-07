@@ -1,0 +1,10 @@
+name: "Nightwatch AI Tracking"
+description: "Nightwatch feature that tracks how a site appears in AI search responses next to classic rankings."
+source_url: "https://nightwatch.io/ai-tracking/"
+category: "AI Search Visibility"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/nightwatch.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://nightwatch.io/ai-tracking/>\n"
+updated_at: "2026-12-07 17:28"

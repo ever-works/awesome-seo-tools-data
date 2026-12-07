@@ -1,0 +1,10 @@
+name: "Redirect Path"
+description: "Chrome extension from Ayima that shows HTTP status codes and redirect chains for the page you load."
+source_url: "https://www.ayima.com/redirect-path/"
+category: "SEO Plugins & Extensions"
+tags:
+  - "free-plan"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ayima.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.ayima.com/redirect-path/>\n"
+updated_at: "2026-12-07 17:28"

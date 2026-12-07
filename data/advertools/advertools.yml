@@ -1,0 +1,10 @@
+name: "advertools"
+description: "Python library for online marketing and SEO tasks such as crawling, sitemap and robots.txt parsing and log analysis."
+source_url: "https://github.com/eliasdabbas/advertools"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/eliasdabbas/advertools>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

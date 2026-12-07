@@ -1,0 +1,9 @@
+name: "ProRankTracker"
+description: "Rank tracker that checks search positions across many engines and locations and supports local and mobile results."
+source_url: "https://proranktracker.com/"
+category: "Rank Tracking"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/proranktracker.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://proranktracker.com/>\n"
+updated_at: "2026-12-07 17:28"

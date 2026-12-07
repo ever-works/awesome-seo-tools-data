@@ -1,0 +1,9 @@
+name: "Dead Link Checker"
+description: "Online tool that scans a website for broken links and lists the pages where they appear."
+source_url: "https://www.deadlinkchecker.com/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/www.deadlinkchecker.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.deadlinkchecker.com/>\n"
+updated_at: "2026-12-07 17:28"

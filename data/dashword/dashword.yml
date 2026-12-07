@@ -1,0 +1,9 @@
+name: "Dashword"
+description: "Content research tool that gives an AI agent terms, questions and target length for a keyphrase over MCP, and scores drafts without limit."
+source_url: "https://www.dashword.com/"
+category: "Content Optimization"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dashword.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.dashword.com/>\n"
+updated_at: "2026-12-07 17:28"

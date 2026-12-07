@@ -1,0 +1,10 @@
+name: "Request Metrics"
+description: "Real-user monitoring service that reports Core Web Vitals and their effect on search performance."
+source_url: "https://requestmetrics.com/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "freemium"
+  - "page-speed"
+icon_url: "https://icons.duckduckgo.com/ip3/requestmetrics.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://requestmetrics.com/>\n"
+updated_at: "2026-12-07 17:28"

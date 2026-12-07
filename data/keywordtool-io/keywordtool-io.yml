@@ -1,0 +1,10 @@
+name: "KeywordTool.io"
+description: "Keyword suggestion tool that uses autocomplete data from Google, YouTube, Bing, Amazon and other platforms."
+source_url: "https://keywordtool.io/"
+category: "Keyword Research"
+tags:
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/keywordtool.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://keywordtool.io/>\n"
+updated_at: "2026-12-07 17:28"

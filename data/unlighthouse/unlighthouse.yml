@@ -1,0 +1,10 @@
+name: "Unlighthouse"
+description: "Scans a whole website with Lighthouse and shows scores for every page in one report."
+source_url: "https://unlighthouse.dev/"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "page-speed"
+icon_url: "https://icons.duckduckgo.com/ip3/unlighthouse.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://unlighthouse.dev/>\n- Repository: <https://github.com/harlan-zw/unlighthouse>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

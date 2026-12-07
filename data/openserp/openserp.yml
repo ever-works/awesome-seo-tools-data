@@ -1,0 +1,10 @@
+name: "openserp"
+description: "Self-hosted search service for AI agents and SEO work that renders Google, Bing, Yandex, Baidu, DuckDuckGo and Ecosia in a real browser and returns ranked results and page Markdown through an API, CLI or MCP."
+source_url: "https://github.com/karust/openserp"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/karust/openserp>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

@@ -1,0 +1,10 @@
+name: "Panguin Tool"
+description: "Overlays Google algorithm update dates on Analytics traffic to see whether a drop matches an update."
+source_url: "https://barracuda.digital/panguin-tool/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "free-plan"
+  - "algorithm-updates"
+icon_url: "https://icons.duckduckgo.com/ip3/barracuda.digital.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://barracuda.digital/panguin-tool/>\n"
+updated_at: "2026-12-07 17:28"

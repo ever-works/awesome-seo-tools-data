@@ -1,0 +1,10 @@
+name: "GTmetrix"
+description: "Page speed testing service built on Lighthouse that includes waterfall charts, test locations and monitoring."
+source_url: "https://gtmetrix.com/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "freemium"
+  - "page-speed"
+icon_url: "https://icons.duckduckgo.com/ip3/gtmetrix.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://gtmetrix.com/>\n"
+updated_at: "2026-12-07 17:28"

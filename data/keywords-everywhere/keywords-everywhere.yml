@@ -1,0 +1,10 @@
+name: "Keywords Everywhere"
+description: "Browser extension and web tool that shows search volume, cost per click and related keywords directly on search result pages."
+source_url: "https://keywordseverywhere.com/"
+category: "Keyword Research"
+tags:
+  - "paid"
+  - "chrome-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/keywordseverywhere.com.ico"
+markdown: "## Links\n\n- Website: <https://keywordseverywhere.com/>\n"
+updated_at: "2026-12-07 17:28"

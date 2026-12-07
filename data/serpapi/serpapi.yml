@@ -1,0 +1,10 @@
+name: "SerpApi"
+description: "Search results API that returns structured data from Google and other engines, used to build rank trackers and SEO tools."
+source_url: "https://serpapi.com/"
+category: "Rank Tracking"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/serpapi.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://serpapi.com/>\n"
+updated_at: "2026-12-07 17:28"

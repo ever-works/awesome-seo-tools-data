@@ -1,0 +1,10 @@
+name: "Matomo"
+description: "Open-source web analytics platform with search keyword and Search Console reports, usable in the cloud or self-hosted."
+source_url: "https://matomo.org/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "open-source"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/matomo.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://matomo.org/>\n- Repository: <https://github.com/matomo-org/matomo>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

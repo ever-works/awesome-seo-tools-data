@@ -1,0 +1,10 @@
+name: "GoAccess"
+description: "Real-time web log analyzer that runs in a terminal or browser and reports on visitors, bots and status codes."
+source_url: "https://goaccess.io/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "open-source"
+  - "log-analysis"
+icon_url: "https://icons.duckduckgo.com/ip3/goaccess.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://goaccess.io/>\n- Repository: <https://github.com/allinurl/goaccess>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:28"

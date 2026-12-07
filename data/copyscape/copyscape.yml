@@ -1,0 +1,9 @@
+name: "Copyscape"
+description: "Plagiarism checker that finds copies of a page's text on the web, used to protect and verify original content."
+source_url: "https://www.copyscape.com/"
+category: "Content Optimization"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.copyscape.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.copyscape.com/>\n"
+updated_at: "2026-12-07 17:28"

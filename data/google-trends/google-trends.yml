@@ -1,0 +1,10 @@
+name: "Google Trends"
+description: "Google's free tool for comparing the relative popularity of search terms over time and by region."
+source_url: "https://trends.google.com/trends/"
+category: "Keyword Research"
+tags:
+  - "free-plan"
+  - "google"
+icon_url: "https://icons.duckduckgo.com/ip3/trends.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://trends.google.com/trends/>\n"
+updated_at: "2026-12-07 17:28"

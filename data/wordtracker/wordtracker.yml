@@ -1,0 +1,9 @@
+name: "Wordtracker"
+description: "Long-running keyword research tool that returns related terms with volume and competition figures."
+source_url: "https://www.wordtracker.com/"
+category: "Keyword Research"
+tags:
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wordtracker.com.ico"
+markdown: "## Links\n\n- Website: <https://www.wordtracker.com/>\n"
+updated_at: "2026-12-07 17:28"

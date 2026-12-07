@@ -1,0 +1,10 @@
+name: "Schema Markup Validator"
+description: "Official validator from Schema.org that checks structured data in JSON-LD, Microdata and RDFa."
+source_url: "https://validator.schema.org/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "schema"
+icon_url: "https://icons.duckduckgo.com/ip3/validator.schema.org.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://validator.schema.org/>\n"
+updated_at: "2026-12-07 17:28"

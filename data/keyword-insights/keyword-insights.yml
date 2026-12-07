@@ -1,0 +1,10 @@
+name: "Keyword Insights"
+description: "Clusters large keyword lists by SERP similarity and intent and produces content briefs from the results."
+source_url: "https://www.keywordinsights.ai/"
+category: "Keyword Research"
+tags:
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.keywordinsights.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.keywordinsights.ai/>\n"
+updated_at: "2026-12-07 17:28"

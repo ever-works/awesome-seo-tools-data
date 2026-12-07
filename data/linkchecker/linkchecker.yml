@@ -1,0 +1,10 @@
+name: "LinkChecker"
+description: "Python tool that checks websites and local documents for broken links."
+source_url: "https://github.com/linkchecker/linkchecker"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/linkchecker/linkchecker>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 17:28"

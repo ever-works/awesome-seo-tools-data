@@ -1,0 +1,10 @@
+name: "Grammarly"
+description: "Writing assistant that checks grammar, clarity and tone, used to polish web content."
+source_url: "https://www.grammarly.com/"
+category: "Content Optimization"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.grammarly.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.grammarly.com/>\n"
+updated_at: "2026-12-07 17:28"
