@@ -1,18 +1,21 @@
-company_name: "Awesome SEO Tools"
+company_name: Awesome SEO Tools
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome SEO Tools"
-initial_prompt: "A curated directory of SEO software: all-in-one suites, rank trackers, keyword research, site audit crawlers, backlink tools, content optimization, local SEO, plugins and reporting. Categories: All-in-One SEO Suites, Rank Tracking, Keyword Research, Technical SEO & Site Audits, Backlinks & Link Building, Content Optimization, Local SEO, SEO Plugins & Extensions, SEO Reporting & Dashboards, Open-Source SEO Tools, AI Search Visibility. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-seo-tools-website"
-company_website: "https://seo-tools.ever.works"
+name: Awesome SEO Tools
+initial_prompt: "A curated directory of SEO software: all-in-one suites, rank
+  trackers, keyword research, site audit crawlers, backlink tools, content
+  optimization, local SEO, plugins and reporting. Categories: All-in-One SEO
+  Suites, Rank Tracking, Keyword Research, Technical SEO & Site Audits,
+  Backlinks & Link Building, Content Optimization, Local SEO, SEO Plugins &
+  Extensions, SEO Reporting & Dashboards, Open-Source SEO Tools, AI Search
+  Visibility. For every item capture the official website, a short factual
+  description written fresh, the pricing model, and for open-source items the
+  repository and license."
+website_repo: ever-works/awesome-seo-tools-website
+company_website: https://seo-tools.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +27,12 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "SEO Software"
-    hero_title: "Tools to Rank, Audit and"
-    hero_title_gradient: "Grow Search Traffic"
-    hero_description: "A curated directory of SEO software: all-in-one suites, rank trackers, keyword research, site audit crawlers, backlink tools, content optimization, local SEO, plugins and reporting."
+    hero_badge_text: SEO Software
+    hero_title: Tools to Rank, Audit and
+    hero_title_gradient: Grow Search Traffic
+    hero_description: "A curated directory of SEO software: all-in-one suites, rank
+      trackers, keyword research, site audit crawlers, backlink tools, content
+      optimization, local SEO, plugins and reporting."
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +42,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
