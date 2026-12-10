@@ -1,0 +1,11 @@
+name: "SensAI GSC"
+description: "SensAI GSC gives AI agents read-only access to Google Search Console via a local MCP server or CLI. List properties, query performance, export CSV, check submitted sitemaps and inspect indexed URLs."
+source_url: "https://sensai.io/gsc/"
+category: "Open-Source SEO Tools"
+tags:
+  - "open-source"
+  - "cli"
+  - "search-console"
+icon_url: "https://icons.duckduckgo.com/ip3/sensai.io.ico"
+markdown: "## Pricing\n\nFree. MIT license.\n\n## Links\n\n- Website: <https://sensai.io/gsc/>\n- Repository: <https://github.com/sensai-academy/sensai-gsc>\n"
+updated_at: "2026-12-09 10:40"

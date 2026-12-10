@@ -1,0 +1,9 @@
+name: "SensAI Free Skills"
+description: "The repository contains free Agent Skills for content editing, semantic SEO and AI search."
+source_url: "https://sensai.io/en/free-skills/"
+category: "Content Optimization"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/sensai.io.ico"
+markdown: "## Pricing\n\nFree. MIT license.\n\n## Links\n\n- Website: <https://sensai.io/en/free-skills/>\n- Repository: <https://github.com/sensai-academy/sensai-free-skills>\n"
+updated_at: "2026-12-09 10:40"
