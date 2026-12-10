@@ -1,0 +1,29 @@
+name: Digital Scholar Event Schema Generator
+description: Free browser form for creating copyable Schema.org Event JSON-LD from
+  a schedule, venue, organizer and optional ticket details.
+source_url: https://digitalscholar.in/event-schema-generator/
+category: Technical SEO & Site Audits
+tags:
+- free-plan
+- schema
+markdown: '## Pricing
+
+
+  Free to use without an account.
+
+
+  ## What it does
+
+
+  Enter the details of a real event and copy the generated JSON-LD. Generation runs
+  in the browser after the page loads. The optional Validate and Test controls send
+  markup to Google services. The surrounding site uses analytics and advertising tags.
+
+
+  ## Links
+
+
+  - Generator: <https://digitalscholar.in/event-schema-generator/>
+
+  '
+updated_at: 2026-12-09 10:11
