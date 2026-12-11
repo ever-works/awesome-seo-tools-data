@@ -1,0 +1,10 @@
+name: "Redirect Desk"
+description: "Free browser check for a Shopify redirect CSV before import. It flags loops, chains and conflicting destinations without visiting the live site, and the file stays in the browser."
+source_url: "https://kit.chcbz.net/redirect-desk/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "shopify"
+  - "e-commerce"
+markdown: "## Pricing\n\nFree, with no account. An optional manual review of one map is offered separately for $19.\n\n## Links\n\n- Website: <https://kit.chcbz.net/redirect-desk/>\n- Checker: <https://kit.chcbz.net/redirect-desk/check.html>\n"
+updated_at: "2026-12-11 09:10"
