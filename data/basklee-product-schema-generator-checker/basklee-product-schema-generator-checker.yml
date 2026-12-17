@@ -1,0 +1,11 @@
+name: "Basklee Product Schema Generator & Checker"
+description: "Free checker for a page's title, description, H1, canonical and indexing directives that also validates Product and Offer structured data against Google and Yandex requirements and generates product JSON-LD. A no-sign-up tool from the Basklee ecommerce CMS."
+source_url: "https://basklee.com/en/tools/seo-check"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "schema"
+  - "e-commerce"
+icon_url: "https://basklee.com/icon-192.png"
+markdown: "## Pricing\n\nFree, no sign-up.\n\n## What it does\n\nPaste a page URL or its HTML. The checker reports the title, description, H1, canonical URL, indexing directives and social previews, reads JSON-LD and Microdata, and checks a product page's Product and Offer data (name, image, brand, price, currency, availability) against Google's and Yandex's requirements. A generator turns product details into JSON-LD to copy. It reads the page's initial HTML without running JavaScript, so dynamic stores need to paste rendered HTML. It is a free tool from Basklee, a hosted ecommerce CMS.\n\n## Links\n\n- Checker: <https://basklee.com/en/tools/seo-check>\n"
+updated_at: "2026-12-17 12:30"
