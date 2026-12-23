@@ -1,0 +1,11 @@
+name: "Maestro Redirect Timing"
+description: "Inspect a browser HAR file to measure HTTP redirect delays and find where campaign parameters disappear. Compare each chain against a time budget without uploading the file."
+source_url: "https://maestrogtm.com/redirect-timing/"
+category: "Technical SEO & Site Audits"
+tags: 
+  - open-source
+  - page-speed
+  - site-audit
+  - free-plan
+markdown: "## Using the checker\n\nOpen a sanitized HAR file or try the built-in example. The report separates redirect time from the final page response and shows the status code and elapsed time for each redirect. The example takes 240 ms across two redirects. The second drops the utm_content parameter.\n\n## Pricing\n\nFree with no account. The source code uses the MIT license.\n\n## Links\n\n- [Run the checker](https://maestrogtm.com/redirect-timing/)\n- [Source code and tests](https://github.com/timkeeeeeen/maestro-redirect-timing)\n"
+updated_at: "2026-12-23 09:30"
