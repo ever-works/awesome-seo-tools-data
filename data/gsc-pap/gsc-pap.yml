@@ -1,0 +1,10 @@
+name: "GSC PAP"
+description: "Hosted MCP server that lets Claude, ChatGPT and Cursor read your Search Console, GA4 and Bing data."
+source_url: "https://gscpap.com/"
+category: "SEO Reporting & Dashboards"
+tags:
+  - "free-plan"
+  - "search-console"
+icon_url: "https://icons.duckduckgo.com/ip3/gscpap.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://gscpap.com/>\n"
+updated_at: "2026-12-26 00:00"
