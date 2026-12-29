@@ -1,6 +1,6 @@
 ## Pricing
 
-Free and open source (MIT). No account, no sign-up, nothing uploaded - everything runs in the browser.
+The checker is free and open source (MIT), with no account. The robots.txt you paste stays in the browser. The maker also sells a checklist pack, a playbook, audits and a robots.txt fixing service from the same page.
 
 ## What it does
 
