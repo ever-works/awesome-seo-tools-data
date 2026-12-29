@@ -1,0 +1,12 @@
+name: "AI Visibility Checker"
+description: "Free browser-only checker: paste a robots.txt and see whether 10 AI search and training crawlers are allowed, blocked or have no rule, plus a fixed robots.txt and an llms.txt template."
+source_url: "https://sangda.github.io/ai-visibility-checker/"
+category: "AI Search Visibility"
+tags:
+  - "free-plan"
+  - "open-source"
+  - "privacy"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/sangda.github.io.ico"
+markdown: "## Pricing\n\nThe checker is free and open source (MIT), with no account. The robots.txt you paste stays in the browser. The maker also sells a checklist pack, a playbook, audits and a robots.txt fixing service from the same page.\n\n## What it does\n\n- Paste a robots.txt and see, for 10 AI crawlers (OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot, Google-Extended, Googlebot, CCBot), whether each one is allowed, blocked or has no rule, and which rule matched (RFC 9309)\n- Returns a ready-to-paste fixed robots.txt and an llms.txt template\n- Includes a 15-point AI search readiness checklist\n- Does not check WAF/CDN blocks, meta robots, content extractability or schema\n\n## Links\n\n- Tool: <https://sangda.github.io/ai-visibility-checker/>\n- Source (MIT): <https://github.com/sangda/ai-visibility-checker>\n"
+updated_at: "2026-12-29 08:16"
