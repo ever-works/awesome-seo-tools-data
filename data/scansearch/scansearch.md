@@ -7,6 +7,7 @@ ScanSearch is a free reference and toolset for the technical side of a website a
 - HTTP Status with the redirect chain of a URL
 - Full response headers, plus a graded check of CSP, HSTS, X-Frame-Options and related headers
 - Tech stack detection, DNS records (A, AAAA, MX, NS, TXT, CNAME, SOA), WHOIS and SSL validity and expiry
+- Port check, ping, traceroute and an online Nmap scan
 - Subdomain finder from Certificate Transparency logs
 - Browser-only tools where nothing is sent to a server: EML header analyzer, CIDR and subnet calculators, JWT decoder, CVSS v3.1 calculator
 - Reference pages for the 100 most used TCP and UDP ports and common internet-facing misconfigurations
@@ -17,7 +18,7 @@ Lookup tools run one request per user action and are meant for sites and hosts y
 
 ## Pricing
 
-Free. No account, no advertising and no affiliate links. ScanSearch has no paid plan.
+Free, with no account and no paid plan. ScanSearch is run by the team behind Secably, a separate monitoring service that the site promotes.
 
 ## Links
 
