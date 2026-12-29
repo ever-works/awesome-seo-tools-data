@@ -1,0 +1,10 @@
+name: "ScanSearch"
+description: "Free network and website check tools with a reference of ports, services and common exposures. HTTP status and redirect chain, response and security headers, tech stack, DNS, WHOIS and SSL checks run per request with no account; CIDR, JWT and CVSS calculators run in the browser."
+source_url: "https://scansearch.net/en/"
+category: "Technical SEO & Site Audits"
+tags:
+  - "free-plan"
+  - "privacy"
+icon_url: "https://scansearch.net/static/favicon.svg"
+markdown: "## Overview\n\nScanSearch is a free reference and toolset for the technical side of a website and its server. For technical SEO work the useful parts are the HTTP Status checker (status code and the full redirect chain), the HTTP Headers and Security Headers checks, the Tech Stack detector (web server, CMS and frameworks), DNS Lookup, WHOIS and the SSL Certificate Checker.\n\n## Features\n\n- HTTP Status with the redirect chain of a URL\n- Full response headers, plus a graded check of CSP, HSTS, X-Frame-Options and related headers\n- Tech stack detection, DNS records (A, AAAA, MX, NS, TXT, CNAME, SOA), WHOIS and SSL validity and expiry\n- Port check, ping, traceroute and an online Nmap scan\n- Subdomain finder from Certificate Transparency logs\n- Browser-only tools where nothing is sent to a server: EML header analyzer, CIDR and subnet calculators, JWT decoder, CVSS v3.1 calculator\n- Reference pages for the 100 most used TCP and UDP ports and common internet-facing misconfigurations\n\n## Good to know\n\nLookup tools run one request per user action and are meant for sites and hosts you own or may test. ScanSearch is not an internet-wide scanning service.\n\n## Pricing\n\nFree, with no account and no paid plan. ScanSearch is run by the team behind Secably, a separate monitoring service that the site promotes.\n\n## Links\n\n- Website: <https://scansearch.net/en/>\n- Tools: <https://scansearch.net/en/tools/>\n- HTTP Status checker: <https://scansearch.net/en/tools/http-status/>\n"
+updated_at: "2026-12-29 08:16"
