@@ -1,0 +1,11 @@
+name: "WebTrackly"
+description: "Downloadable domain lists by TLD and by CMS or platform (WordPress, Shopify, Wix and 70+ more), plus domain data files with NS, MX, IP and CMS fields, for building link prospect lists and sizing markets. One-time packages from $3.50 or monthly plans from $29."
+source_url: "https://webtrackly.com/"
+category: "Backlinks & Link Building"
+tags:
+  - "paid"
+  - "outreach"
+  - "api"
+icon_url: "https://webtrackly.com/static/images/apple-touch-icon.png"
+markdown: "## Overview\n\nWebTrackly sells domain databases as files. There are domain lists for 716 TLD zones, lists of websites detected on a given CMS or platform, and per-TLD domain data files with NS, MX, IP address and CMS fields. SEO teams use the CMS and TLD lists to build link prospect lists and to estimate how many sites run a given platform.\n\n## Features\n\n- Domain lists by TLD and by CMS or platform, one domain per row\n- Domain data files in JSONL with DNS, hosting and CMS fields\n- Each product page shows the record count, file version, schema and a sample when one is available\n- REST API on monthly plans\n- Free tools without an account: CMS detector, domain list TLD extractor and zone file parser\n\n## Good to know\n\nThe files contain domains and technical fields only. They do not include contact details, traffic estimates or backlink metrics.\n\n## Pricing\n\nSingle packages are one-time purchases starting at $3.50. Pro is $29 a month for 50 package downloads and 10 dataset downloads with 30K API calls; Enterprise is $99 a month for 200 and 50 downloads with 300K API calls. A free account lets you browse the catalog and download free samples, without download credits or API access.\n\n## Links\n\n- Website: <https://webtrackly.com/>\n- Pricing: <https://webtrackly.com/pricing/>\n- CMS detector: <https://webtrackly.com/tools/cms-detector/>\n"
+updated_at: "2026-12-28 12:00"
